@@ -1,0 +1,33 @@
+.git
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+test_env
+.env.local
+
+# ML Models & Checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+data/checkpoints/
+data/nllb_toto_model/
+data/en2toto_roman_tiny/
+data/en2toto_bengali_tiny/
+data/clean_corpus.jsonl
+
+# Training & Extraction Scripts
+extract_corpus.py
+generate_clean_dataset.py
+integrate_and_clean_master.py
+train.py
+train_nllb.py
+infer.py
+infer_nllb.py
+evaluate.py
+model.py
+tokenizer.py
+run_train.sh
+*.bat

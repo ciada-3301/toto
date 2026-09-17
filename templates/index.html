@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toto Language Translation Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+Toto&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <span class="header-tag">DOCUMENTATION & TRANSLATION ENGINE</span>
+                <h1 class="header-title">Toto — English Translator</h1>
+            </div>
+            <div class="header-status">
+                <span class="status-indicator"></span>
+                <span class="status-label" id="engine-status">{{ engine.model_type }}</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Translation Studio Card -->
+        <section class="translation-card">
+            <!-- Direction Bar -->
+            <div class="direction-bar">
+                <div class="lang-label" id="source-lang-label">English</div>
+                <button type="button" class="swap-button" id="swap-btn" title="Swap languages">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="8" x2="6" y2="8"></line>
+                        <polyline points="10 4 6 8 10 12"></polyline>
+                        <line x1="6" y1="16" x2="18" y2="16"></line>
+                        <polyline points="14 20 18 16 14 12"></polyline>
+                    </svg>
+                </button>
+                <div class="lang-label" id="target-lang-label">Toto (Romanized)</div>
+            </div>
+
+            <!-- Editor Grid -->
+            <div class="editor-grid">
+                <!-- Source Panel -->
+                <div class="editor-panel source-panel">
+                    <textarea 
+                        id="source-input" 
+                        class="text-input" 
+                        placeholder="Enter English text, words, or sentences..." 
+                        rows="6"
+                        spellcheck="false"
+                        autofocus></textarea>
+                    
+                    <div class="panel-footer">
+                        <span class="char-counter" id="char-count">0 characters</span>
+                        <div class="panel-actions">
+                            <button type="button" class="btn btn-secondary" id="clear-btn">Clear</button>
+                            <button type="button" class="btn btn-primary" id="translate-btn">Translate</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Target Panel -->
+                <div class="editor-panel target-panel">
+                    <div class="output-wrapper">
+                        <div id="target-script-output" class="text-script-output"></div>
+                        <div id="target-output" class="text-output placeholder">Translation will appear here...</div>
+                    </div>
+
+                    <div class="panel-footer target-footer">
+                        <div class="method-meta" id="method-meta">
+                            <span class="method-badge" id="method-badge">Ready</span>
+                            <span class="source-tag" id="source-tag"></span>
+                        </div>
+                        <div class="panel-actions">
+                            <button type="button" class="btn btn-secondary" id="copy-btn">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Quick Access Bar -->
+        <section class="quick-access-section">
+            <h2 class="section-title">Verified Reference Phrases</h2>
+            <div class="pill-group" id="pill-group">
+                <button class="pill" data-text="good morning">good morning</button>
+                <button class="pill" data-text="where are you going">where are you going</button>
+                <button class="pill" data-text="elder brother">elder brother</button>
+                <button class="pill" data-text="younger brother">younger brother</button>
+                <button class="pill" data-text="he is reading a book">he is reading a book</button>
+                <button class="pill" data-text="tomorrow children will play in the park">tomorrow children will play in the park</button>
+                <button class="pill" data-text="i am drinking water">i am drinking water</button>
+                <button class="pill" data-text="she cooks dinner">she cooks dinner</button>
+                <button class="pill" data-text="bright">bright</button>
+                <button class="pill" data-text="to worship">to worship</button>
+                <button class="pill" data-text="grater">grater</button>
+                <button class="pill" data-text="peacock">peacock</button>
+                <button class="pill" data-text="dragonfly">dragonfly</button>
+                <button class="pill" data-text="rice plant">rice plant</button>
+            </div>
+        </section>
+
+        <!-- Lexicon Explorer Section -->
+        <section class="lexicon-section">
+            <div class="lexicon-header">
+                <div>
+                    <h2 class="section-title">Lexicon & Parallel Corpus Explorer</h2>
+                    <p class="section-subtitle">Searchable dictionary records compiled from Totopara community fieldwork.</p>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="lexicon-search" class="search-input" placeholder="Filter dictionary entries...">
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="lexicon-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 50%;">English</th>
+                            <th style="width: 50%;">Toto (Romanized)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lexicon-tbody">
+                        <tr>
+                            <td colspan="2" class="table-loading">Loading lexicon entries...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <div class="footer-container">
+            <span>Toto Endangered Language Documentation Initiative</span>
+            <span>Totopara, Alipurduar, West Bengal</span>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,367 @@
+{"english": "good morning", "toto": "Toisho hinwa? / Kani tirihe?"}
+{"english": "Good morning to you", "toto": "Toisho hinwa?"}
+{"english": "hello", "toto": "Kani tirihe? / Kiba na?"}
+{"english": "hi", "toto": "Kani tirihe?"}
+{"english": "greetings", "toto": "Kani tirihe?"}
+{"english": "how are you", "toto": "Nane kiba? / Kani tirihe?"}
+{"english": "How are you?", "toto": "Nane kiba? / Kani tirihe?"}
+{"english": "How are you doing?", "toto": "Nane kiba?"}
+{"english": "Are you well?", "toto": "Kani tirihe?"}
+{"english": "Are you fine?", "toto": "Nane kiba?"}
+{"english": "i am fine", "toto": "Ka kiba mi"}
+{"english": "I am doing well", "toto": "Ka kiba mi"}
+{"english": "I am well", "toto": "Ka tiri mi"}
+{"english": "Everything is fine", "toto": "Sobo kiba mi"}
+{"english": "what is your name", "toto": "Nako ming tebe?"}
+{"english": "What is your name?", "toto": "Nako ming tebe?"}
+{"english": "My name is", "toto": "Kako ming"}
+{"english": "where are you going", "toto": "Toisho hinwa? / Nati hete lona?"}
+{"english": "Where are you going?", "toto": "Toisho hinwa? / Nati hete lona?"}
+{"english": "Where are you heading?", "toto": "Toisho hinwa?"}
+{"english": "I am going home", "toto": "Ka shate lona"}
+{"english": "I am going to the market", "toto": "Ka bazarta lona"}
+{"english": "I am going to the river", "toto": "Ka jorata lona"}
+{"english": "where do you live", "toto": "Nati hete gani?"}
+{"english": "Where do you live?", "toto": "Nati hete gani?"}
+{"english": "I live in Totopara", "toto": "Ka Totoparata gani"}
+{"english": "what are you doing", "toto": "Nati tebe kam jowa?"}
+{"english": "What are you doing?", "toto": "Nati tebe kam jowa?"}
+{"english": "goodbye", "toto": "Noi leye"}
+{"english": "see you later", "toto": "Noi leye"}
+{"english": "See you tomorrow", "toto": "Noiko leye"}
+{"english": "thank you", "toto": "Engtapa"}
+{"english": "Thank you very much", "toto": "Engtapa jangva"}
+{"english": "thanks", "toto": "Engtapa"}
+{"english": "please", "toto": "Gadu pira"}
+{"english": "come in", "toto": "Gadu pira"}
+{"english": "Come inside", "toto": "Gadu pira"}
+{"english": "welcome", "toto": "Kiba ewa"}
+{"english": "yes", "toto": "Oi"}
+{"english": "no", "toto": "Ma"}
+{"english": "not", "toto": "Ma"}
+{"english": "come here", "toto": "Ete lo"}
+{"english": "go there", "toto": "Hate lo"}
+{"english": "drink water", "toto": "Ti da"}
+{"english": "eat food", "toto": "Ama ca"}
+{"english": "eat rice", "toto": "Ama ca"}
+{"english": "i am hungry", "toto": "Ka chapa mi"}
+{"english": "i am thirsty", "toto": "Ka tidui mi"}
+{"english": "let us go", "toto": "Kaiche loce"}
+{"english": "Let's go", "toto": "Kaiche loce"}
+{"english": "Let's go together", "toto": "Kaiche loce"}
+{"english": "good", "toto": "kiba"}
+{"english": "very good", "toto": "Iprang kiba"}
+{"english": "bad", "toto": "mengtapa"}
+{"english": "i know", "toto": "Ka sena"}
+{"english": "i do not know", "toto": "Ka ma jowa"}
+{"english": "I don't know", "toto": "Ka ma jowa"}
+{"english": "what is this", "toto": "Ibe tebe?"}
+{"english": "What is this?", "toto": "Ibe tebe?"}
+{"english": "what is that", "toto": "Hobe tebe?"}
+{"english": "What is that?", "toto": "Hobe tebe?"}
+{"english": "brother", "toto": "nobepa (elder) / mokoidangbepa (younger)"}
+{"english": "elder brother", "toto": "nobepa"}
+{"english": "younger brother", "toto": "mokoidangbepa"}
+{"english": "sister", "toto": "nocima (elder) / mokoidangma (younger)"}
+{"english": "elder sister", "toto": "nocima"}
+{"english": "younger sister", "toto": "mokoidangma"}
+{"english": "father", "toto": "aba / apa"}
+{"english": "mother", "toto": "ayo / ajo"}
+{"english": "parents", "toto": "apa ayo"}
+{"english": "son", "toto": "ape / apebi"}
+{"english": "daughter", "toto": "maima / apema"}
+{"english": "child", "toto": "apebi"}
+{"english": "children", "toto": "apebiko"}
+{"english": "baby", "toto": "ape moko"}
+{"english": "husband", "toto": "wawa"}
+{"english": "wife", "toto": "maima"}
+{"english": "grandfather", "toto": "pupu / phopho"}
+{"english": "grandmother", "toto": "mumu / momo"}
+{"english": "friend", "toto": "bairo / kum bairo"}
+{"english": "man", "toto": "dinga"}
+{"english": "men", "toto": "dingako"}
+{"english": "woman", "toto": "maima / cima"}
+{"english": "women", "toto": "maimako"}
+{"english": "person", "toto": "dinga"}
+{"english": "people", "toto": "dingako / totota"}
+{"english": "Toto person", "toto": "Toto dinga"}
+{"english": "Toto people", "toto": "Totota"}
+{"english": "Toto language", "toto": "Totota topowa"}
+{"english": "sky", "toto": "dingba"}
+{"english": "sun", "toto": "sani"}
+{"english": "moon", "toto": "tarita / tari"}
+{"english": "star", "toto": "bikring / bigna"}
+{"english": "stars", "toto": "bignako"}
+{"english": "water", "toto": "ti / ami"}
+{"english": "river", "toto": "jora / tui jora"}
+{"english": "stream", "toto": "jora moko"}
+{"english": "waterfall", "toto": "toisi agosoiwa jora"}
+{"english": "mountain", "toto": "yaghoye / jora"}
+{"english": "hill", "toto": "yaghoye / toiso"}
+{"english": "forest", "toto": "tungca / natingwa tungca"}
+{"english": "jungle", "toto": "tungca"}
+{"english": "tree", "toto": "pashing / sing"}
+{"english": "trees", "toto": "pashingko"}
+{"english": "wood", "toto": "pashing"}
+{"english": "flower", "toto": "pupa / pungpa"}
+{"english": "fruit", "toto": "athe"}
+{"english": "leaf", "toto": "lapte / lapti"}
+{"english": "fire", "toto": "mi / misi"}
+{"english": "wind", "toto": "ti / tiri"}
+{"english": "air", "toto": "ti"}
+{"english": "rain", "toto": "tui / wawa"}
+{"english": "cloud", "toto": "bhuiwa / mutuibi"}
+{"english": "earth", "toto": "mungto"}
+{"english": "land", "toto": "mungto"}
+{"english": "soil", "toto": "mungto"}
+{"english": "stone", "toto": "lantui"}
+{"english": "rock", "toto": "lantui koko"}
+{"english": "sand", "toto": "balu"}
+{"english": "road", "toto": "lam / lamte"}
+{"english": "path", "toto": "lamte"}
+{"english": "house", "toto": "sha / nu"}
+{"english": "home", "toto": "sha"}
+{"english": "village", "toto": "gaon / Totopara"}
+{"english": "dog", "toto": "kiabi"}
+{"english": "cat", "toto": "mengu / lamu chenge"}
+{"english": "cow", "toto": "mushu"}
+{"english": "bull", "toto": "mushu pipa"}
+{"english": "ox", "toto": "mushu pipa"}
+{"english": "buffalo", "toto": "bishi"}
+{"english": "pig", "toto": "pikri / pika"}
+{"english": "goat", "toto": "chagol / gorang"}
+{"english": "chicken", "toto": "keka"}
+{"english": "cock", "toto": "keka biwa"}
+{"english": "hen", "toto": "keka maima"}
+{"english": "bird", "toto": "bija / bepai"}
+{"english": "fish", "toto": "nya / ngya"}
+{"english": "elephant", "toto": "hati / pashingko"}
+{"english": "tiger", "toto": "kapa / sapu"}
+{"english": "deer", "toto": "kashia"}
+{"english": "snake", "toto": "pui / tubi"}
+{"english": "horse", "toto": "ghora / ta"}
+{"english": "monkey", "toto": "makra / mugri"}
+{"english": "bear", "toto": "makam"}
+{"english": "rice", "toto": "ama (cooked) / me (raw)"}
+{"english": "cooked rice", "toto": "ama"}
+{"english": "raw rice", "toto": "me"}
+{"english": "paddy", "toto": "me"}
+{"english": "meat", "toto": "sha / sha bi"}
+{"english": "salt", "toto": "chum / sum"}
+{"english": "chilli", "toto": "marchi / maychis"}
+{"english": "milk", "toto": "dud / titi"}
+{"english": "egg", "toto": "ti / kekati"}
+{"english": "vegetable", "toto": "ebri / ebribi"}
+{"english": "liquor", "toto": "eu / yu"}
+{"english": "rice beer", "toto": "eu"}
+{"english": "tea", "toto": "cha / chawa"}
+{"english": "ginger", "toto": "heng / ada"}
+{"english": "garlic", "toto": "lashun"}
+{"english": "onion", "toto": "piyaj"}
+{"english": "oil", "toto": "tel"}
+{"english": "bamboo", "toto": "pa / pashing"}
+{"english": "bamboo vessel", "toto": "pa poto"}
+{"english": "bow", "toto": "li / lipo"}
+{"english": "arrow", "toto": "bra / libla"}
+{"english": "knife", "toto": "katuwa / dao"}
+{"english": "clothes", "toto": "kapor / angdo"}
+{"english": "bed", "toto": "khat / dowa"}
+{"english": "door", "toto": "duwar / lamte"}
+{"english": "pot", "toto": "poto"}
+{"english": "spoon", "toto": "chamoch"}
+{"english": "to go", "toto": "hinwa / waŋa / lona"}
+{"english": "go", "toto": "hin / lo"}
+{"english": "to come", "toto": "ewa / lowa"}
+{"english": "come", "toto": "ete lo / ewa"}
+{"english": "to eat", "toto": "cawa / cawa jowa"}
+{"english": "eat", "toto": "ca"}
+{"english": "to drink", "toto": "tidawa / chuwa"}
+{"english": "drink", "toto": "da / chu"}
+{"english": "to see", "toto": "nongwa"}
+{"english": "see", "toto": "nong"}
+{"english": "to look", "toto": "nongwa"}
+{"english": "look", "toto": "nong"}
+{"english": "to hear", "toto": "noangwa"}
+{"english": "to listen", "toto": "noangwa / hingna"}
+{"english": "listen", "toto": "hingna"}
+{"english": "to speak", "toto": "jangwa / topowa"}
+{"english": "speak", "toto": "jang"}
+{"english": "to say", "toto": "jangwa"}
+{"english": "say", "toto": "jang"}
+{"english": "to tell", "toto": "jangna"}
+{"english": "to sit", "toto": "chekepa / gadu pira"}
+{"english": "sit", "toto": "chekepa"}
+{"english": "to stand", "toto": "shadinpa / yepowa"}
+{"english": "stand", "toto": "shadinpa"}
+{"english": "to sleep", "toto": "muiwa / dowa"}
+{"english": "sleep", "toto": "mui"}
+{"english": "to run", "toto": "kuhingwa / tuiwat"}
+{"english": "run", "toto": "kuhing"}
+{"english": "to walk", "toto": "hapongshu / hinwa"}
+{"english": "walk", "toto": "hapongshu"}
+{"english": "to work", "toto": "kam jowa"}
+{"english": "work", "toto": "kam"}
+{"english": "to do", "toto": "jowa / banaiwa"}
+{"english": "do", "toto": "jo"}
+{"english": "to make", "toto": "banaiwa"}
+{"english": "make", "toto": "banai"}
+{"english": "to give", "toto": "pina / biwa"}
+{"english": "give", "toto": "pi / bi"}
+{"english": "to take", "toto": "puchra / lawa"}
+{"english": "take", "toto": "puchra"}
+{"english": "to bring", "toto": "pachra / tilana"}
+{"english": "bring", "toto": "pachra"}
+{"english": "to buy", "toto": "choichra / chowa"}
+{"english": "buy", "toto": "choichra"}
+{"english": "to sell", "toto": "lepuna / bikri jowa"}
+{"english": "sell", "toto": "lepuna"}
+{"english": "to laugh", "toto": "minwa"}
+{"english": "laugh", "toto": "min"}
+{"english": "to cry", "toto": "krapwa / kawa"}
+{"english": "cry", "toto": "krap"}
+{"english": "to know", "toto": "sena / jowa"}
+{"english": "know", "toto": "se"}
+{"english": "to clean", "toto": "saiwa"}
+{"english": "clean", "toto": "saiwa"}
+{"english": "to touch", "toto": "shuwa"}
+{"english": "touch", "toto": "shu"}
+{"english": "to wash", "toto": "shuwat"}
+{"english": "wash", "toto": "shuwat"}
+{"english": "to write", "toto": "jodingna / likhewa"}
+{"english": "write", "toto": "jodingna"}
+{"english": "to read", "toto": "paraiwa / ihga"}
+{"english": "read", "toto": "parai"}
+{"english": "to kill", "toto": "sewa / satwa"}
+{"english": "kill", "toto": "sewa"}
+{"english": "to die", "toto": "siwa"}
+{"english": "die", "toto": "si"}
+{"english": "to live", "toto": "gani / ganiwa"}
+{"english": "live", "toto": "gani"}
+{"english": "to stay", "toto": "gani"}
+{"english": "to follow", "toto": "misohuiwa"}
+{"english": "follow", "toto": "misohuiwa"}
+{"english": "big", "toto": "koko / dingba"}
+{"english": "large", "toto": "koko"}
+{"english": "small", "toto": "moko / dangba"}
+{"english": "little", "toto": "moko"}
+{"english": "hot", "toto": "lamba / lambai"}
+{"english": "warm", "toto": "lamba"}
+{"english": "cold", "toto": "jiba / jijingwa"}
+{"english": "sweet", "toto": "tatta / tattapa"}
+{"english": "bitter", "toto": "kawa"}
+{"english": "sour", "toto": "kuroba"}
+{"english": "bright", "toto": "haha / hahipa"}
+{"english": "dark", "toto": "dilen / dilenpa"}
+{"english": "white", "toto": "hangpa"}
+{"english": "black", "toto": "dashi / dashipa"}
+{"english": "red", "toto": "alu / alupa"}
+{"english": "green", "toto": "nil / haro"}
+{"english": "yellow", "toto": "hardi"}
+{"english": "blue", "toto": "bluish / nil"}
+{"english": "new", "toto": "noko / nokowa"}
+{"english": "old", "toto": "champa / champawa"}
+{"english": "long", "toto": "edang / edangpa"}
+{"english": "short", "toto": "edangpa / mokodang"}
+{"english": "tall", "toto": "edangpa"}
+{"english": "heavy", "toto": "liba / libawa"}
+{"english": "light (weight)", "toto": "pelung / pelungpa"}
+{"english": "Light", "toto": "Pelungpa"}
+{"english": "many", "toto": "oishe / bashi"}
+{"english": "much", "toto": "oishe"}
+{"english": "few", "toto": "ishi / iprang"}
+{"english": "all", "toto": "sobo / eprangbi"}
+{"english": "whole", "toto": "sobo"}
+{"english": "important", "toto": "mahatvapurna / liba"}
+{"english": "easy", "toto": "sahaj"}
+{"english": "hard / difficult", "toto": "gara"}
+{"english": "Difficult", "toto": "Gara"}
+{"english": "dirty", "toto": "moila"}
+{"english": "fast", "toto": "joldi / tetringpa"}
+{"english": "slow", "toto": "aste / shanti"}
+{"english": "sharply", "toto": "jijoiva / sedangpa"}
+{"english": "abruptly", "toto": "tetring pa"}
+{"english": "actually", "toto": "i eprang"}
+{"english": "almost", "toto": "i iprang"}
+{"english": "always", "toto": "eprangbi"}
+{"english": "i", "toto": "ka"}
+{"english": "me", "toto": "kako"}
+{"english": "my", "toto": "kako"}
+{"english": "mine", "toto": "kako"}
+{"english": "you", "toto": "nati / nako"}
+{"english": "your", "toto": "nako"}
+{"english": "yours", "toto": "nako"}
+{"english": "he", "toto": "aku / ako"}
+{"english": "she", "toto": "aku / ako"}
+{"english": "it", "toto": "ako / ibe"}
+{"english": "his", "toto": "ako"}
+{"english": "her", "toto": "ako"}
+{"english": "we", "toto": "kiko / kaiche / kina"}
+{"english": "us", "toto": "kiko"}
+{"english": "our", "toto": "kung / kiko"}
+{"english": "ours", "toto": "kiko"}
+{"english": "they", "toto": "akuko / akubiko"}
+{"english": "them", "toto": "akuko"}
+{"english": "their", "toto": "akuko"}
+{"english": "this", "toto": "ibe / ico"}
+{"english": "that", "toto": "hobe / hoco"}
+{"english": "these", "toto": "ibeko"}
+{"english": "those", "toto": "hobeko"}
+{"english": "here", "toto": "ete / eprang"}
+{"english": "there", "toto": "hate"}
+{"english": "where", "toto": "hete / toisho"}
+{"english": "when", "toto": "tebe / bebeka"}
+{"english": "why", "toto": "ha'di / tebe"}
+{"english": "what", "toto": "ha'di / tebe"}
+{"english": "who", "toto": "hateba / hate"}
+{"english": "how", "toto": "tebeba / kani"}
+{"english": "now", "toto": "nekobepa / nokobepa"}
+{"english": "today", "toto": "icine / hane"}
+{"english": "tomorrow", "toto": "noyko / noiko"}
+{"english": "yesterday", "toto": "angji / tarita"}
+{"english": "should not", "toto": "-dinga / -majo (suffix)"}
+{"english": "must not", "toto": "-dinga / -majo"}
+{"english": "one", "toto": "ico / iko"}
+{"english": "1", "toto": "ico"}
+{"english": "two", "toto": "nico / niso"}
+{"english": "2", "toto": "nico"}
+{"english": "three", "toto": "tungco / sungco"}
+{"english": "3", "toto": "tungco"}
+{"english": "four", "toto": "dico / diko"}
+{"english": "4", "toto": "dico"}
+{"english": "five", "toto": "pango / pangco"}
+{"english": "5", "toto": "pango"}
+{"english": "six", "toto": "tuko / tukso"}
+{"english": "6", "toto": "tuko"}
+{"english": "seven", "toto": "nio / niso"}
+{"english": "7", "toto": "nio"}
+{"english": "eight", "toto": "yako / jasho"}
+{"english": "8", "toto": "yako"}
+{"english": "nine", "toto": "kuhu / kuhuco"}
+{"english": "9", "toto": "kuhu"}
+{"english": "ten", "toto": "tago / takho"}
+{"english": "10", "toto": "tago"}
+{"english": "eleven", "toto": "tago ico"}
+{"english": "11", "toto": "tago ico"}
+{"english": "twelve", "toto": "tago nico"}
+{"english": "12", "toto": "tago nico"}
+{"english": "twenty", "toto": "ikai / nisa takho"}
+{"english": "20", "toto": "ikai"}
+{"english": "hundred", "toto": "isho / saya"}
+{"english": "100", "toto": "isho"}
+{"english": "Good morning, how are you?", "toto": "Toisho hinwa, nane kiba?"}
+{"english": "Hello, how are you?", "toto": "Kani tirihe, nane kiba?"}
+{"english": "I am fine, thank you.", "toto": "Ka kiba mi, engtapa."}
+{"english": "Where are you going today?", "toto": "Hane toisho hinwa?"}
+{"english": "I am going home now.", "toto": "Ka nekobepa shate lona."}
+{"english": "Come inside and sit down.", "toto": "Gadu pira, chekepa."}
+{"english": "Please drink some water.", "toto": "Ti chu."}
+{"english": "Let's eat rice together.", "toto": "Ama caiche loce."}
+{"english": "What is your father's name?", "toto": "Nako apako ming tebe?"}
+{"english": "What is your mother's name?", "toto": "Nako ayoko ming tebe?"}
+{"english": "My father is at home.", "toto": "Kako apa shata gani."}
+{"english": "The water is cold.", "toto": "Ti jiba mi."}
+{"english": "The sun is bright today.", "toto": "Icine sani hahipa mi."}
+{"english": "The sky is blue.", "toto": "Dingba ha bluish mi."}
+{"english": "The weather is good.", "toto": "Kiba ha."}
+{"english": "I don't understand.", "toto": "Ka ma sena."}
+{"english": "Please say that again.", "toto": "Noko jang."}
