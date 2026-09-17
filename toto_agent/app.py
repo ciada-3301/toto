@@ -45,10 +45,15 @@ def get_agent():
     return agent
 
 @app.route('/')
+@app.route('/index')
+@app.route('/api')
+@app.route('/api/index')
+@app.route('/api/index.py')
 def index():
     return render_template('index.html', model_name=MODEL_NAME)
 
 @app.route('/api/translate', methods=['POST'])
+@app.route('/translate', methods=['POST'])
 def api_translate():
     data = request.get_json() or {}
     text = (data.get('text') or '').strip()
