@@ -40,7 +40,7 @@ The Toto language (ISO 639-3: \texttt{txo}), a critically endangered Tibeto-Burm
 
 When state-of-the-art multilingual LLMs are applied directly to Toto, three severe failure modes emerge. First, statistical hallucination dominates: lacking parametric exposure to Toto morphology, zero-shot LLMs fabricate plausible-sounding pseudo-Tibeto-Burman syllables or default to unrelated regional languages such as Hindi or Nepali. Second, pragmatic and cultural misalignment occurs: literal translation of English greetings such as ``Good morning'' yields nonsensical interrogatives (e.g., \textit{ha'di}, meaning ``what/why'') rather than culturally authentic situational greetings (\textit{``Toisho hinwa?''}, literally ``Where are you going?''). Third, tokenizer byte-fallback inflates sequence lengths catastrophically whenever non-Latin or newly codified Unicode blocks are encountered, degrading both computational efficiency and morphological coherence.
 
-Recent academic efforts have proposed promising paradigms for underserved languages, including decoupled concept-language Mixture-of-Experts architectures (SUTRA; \cite{bendale2024sutra}), four-tier resource-adaptive continual pretraining and translation-mediated inclusion (BYOL; \cite{zamir2026byol}), and regional corpus and tokenizer evaluations for Assamese \cite{tamang2024repo,tamang2024tokenizers}. Building upon our prior foundational work on Toto linguistic modeling \cite{previous_toto}, we address the reality that all existing scaling paradigms still assume hundreds of millions of web-crawled tokens, million-sentence parliamentary bitext, or commercial MT bridges---none of which exist for Toto.
+Recent academic efforts have proposed promising paradigms for underserved languages, including decoupled concept-language Mixture-of-Experts architectures (SUTRA; \cite{bendale2024sutra}), four-tier resource-adaptive continual pretraining and translation-mediated inclusion (BYOL; \cite{zamir2026byol}), and regional corpus and tokenizer evaluations for Assamese \cite{tamang2024repo,tamang2024tokenizers}. Building upon our prior foundational work on Toto trilingual corpus development, inflectional/derivational morphology, and small language model prototyping (Guha et al., 2025; \cite{guha2025toto}), we address the reality that all existing scaling paradigms still assume hundreds of millions of web-crawled tokens, million-sentence parliamentary bitext, or commercial MT bridges---none of which exist for Toto.
 
 To bridge this gap, we introduce a Grounded Neuro-Symbolic Synthesis framework engineered specifically for ultra-scarcity indigenous languages (visualized end-to-end in Figure~\ref{fig:arch}). Our primary contributions are as follows:
 \begin{itemize}
@@ -322,6 +322,9 @@ A. Conneau et al. 2020. Unsupervised cross-lingual representation learning at sc
 \bibitem{devlin2018bert}
 J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova. 2018. BERT: Pre-training of deep bidirectional transformers for language understanding. \textit{arXiv preprint arXiv:1810.04805}.
 
+\bibitem{guha2025toto}
+A. Guha, S. Saha, D. Ballav, S. Mitra, and H. Chakraborty. 2025. Integrating Linguistics and AI: Morphological Analysis and Corpus development of Endangered Toto Language of West Bengal. \textit{arXiv preprint arXiv:2510.22629}.
+
 \bibitem{joshi2020state}
 P. Joshi, S. Santy, A. Budhiraja, K. Bali, and M. Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In \textit{Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL)}, pages 6282--6293.
 
@@ -330,9 +333,6 @@ M. Popovi\'{c}. 2017. chrF++: Words helping character n-grams. In \textit{Procee
 
 \bibitem{post2018bleu}
 M. Post. 2018. A call for clarity in reporting BLEU scores. In \textit{Proceedings of the Third Conference on Machine Translation (WMT)}, pages 186--191.
-
-\bibitem{previous_toto}
-[Author Name(s)]. [Year]. [Previous Paper Title on Toto Language Processing / Corpus Construction]. [Venue / Journal Placeholder].
 
 \bibitem{tamang2024repo}
 S. Tamang and D. J. Bora. 2024a. Enhancing Assamese NLP capabilities: Introducing a centralized dataset repository. \textit{arXiv preprint arXiv:2410.11291}.
