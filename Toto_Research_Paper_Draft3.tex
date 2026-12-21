@@ -6,13 +6,23 @@
 \usepackage[margin=0.75in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
+\usepackage{tabularx}
 \usepackage{graphicx}
 \usepackage{array}
+\usepackage{microtype}
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
 
 % Suppress all running headers; keep clean page numbering only
 \pagestyle{plain}
+
+% Clean spacing between columns, floats, and captions
+\setlength{\columnsep}{0.25in}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{4pt}
 
 \title{\textbf{Grounded Neuro-Symbolic Synthesis for Critically Endangered Languages Under Ultra-Scarcity: A Case Study on Toto (\texttt{txo})}}
 
@@ -77,8 +87,10 @@ Unlike analytic isolating languages, Toto is postpositional and mildly agglutina
 \centering
 \caption{Codified Morphosyntactic Specification of the Toto Language (\texttt{txo}), detailing the seven grammatical cases, two nominal determiner/number enclitics (nine nominal suffix categories), TAM markers, and pragmatic overrides.}
 \label{tab:grammar}
-\small
-\begin{tabular}{@{}lll@{}}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.22\textwidth} >{\raggedright\arraybackslash}p{0.26\textwidth} >{\raggedright\arraybackslash}X @{}}
 \toprule
 \textbf{Grammatical Category} & \textbf{Morpheme / Structure} & \textbf{Function \& Examples} \\
 \midrule
@@ -97,7 +109,7 @@ Tense \& Aspect (TAM) & \texttt{-na/-mi, -ro, -dang-na, -pate-na} & Pres/Past (\
 Mood \& Negation & \texttt{-ko, -dinga, -majo, mi/ha} & Subjunctive (\texttt{-ko}), ``should not'' (\texttt{-dinga}), Prohibitive (\texttt{-majo}), Copula (\textit{mi/ha}) \\
 Cultural Overrides & \textit{Toisho hinwa?} / \textit{Kani tirihe?} & Situational ``good morning'' (``Where going?'' / ``Are you well?''), avoiding literal \textit{ha'di} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \subsection{Orthography and Unicode 14.0 Representation}
@@ -112,22 +124,24 @@ Deduplication and normalization yielded 8,046 verified parallel entries ($\sim$1
 \centering
 \caption{Statistical Summary of the Curated Toto Corpus, Core Lexicon, and Codified Morphosyntactic Inventory.}
 \label{tab:corpus_stats}
-\small
-\begin{tabular}{@{}lr@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\columnwidth}{@{} >{\raggedright\arraybackslash}X >{\raggedleft\arraybackslash}p{0.40\columnwidth} @{}}
 \toprule
 \textbf{Corpus / Linguistic Feature} & \textbf{Count / Value} \\
 \midrule
-Full OpenXML Parallel Corpus Entries & 8,046 \\
+Full OpenXML Corpus Entries & 8,046 \\
 Parallel Fields per Entry & 5 (EN, Rom., Beng.-Toto, Beng., IPA) \\
 Documented Root \& Inflected Forms & $\sim$1,500 \\
 Canonical Core Lexicon Pairs & 367 \\
-Unique English Concepts (Core Lexicon) & 285 \\
-Unique Toto Lemmas (Core Lexicon) & 340 \\
+Unique English Concepts (Lexicon) & 285 \\
+Unique Toto Lemmas (Lexicon) & 340 \\
 Nominal Suffix Categories & 9 (7 Cases + 2 Enclitics) \\
 Verbal TAM \& Negation Morphemes & 15 \\
 Unicode 14.0 Toto Script Glyphs & 31 (17C, 8V, 5BV, 1 Tone) \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 \begin{figure*}[t]
@@ -196,14 +210,16 @@ Evaluation metrics are defined as follows:
 \centering
 \caption{Master Comparative Benchmark Against Literature Paradigms and Internal Baselines. BLEU and chrF++ are continuous 0--100 scores; Syntax Validity and Hallucination Rate are percentages (\%). NSL values for SUTRA and Mistral reflect Assamese script \cite{tamang2024tokenizers}; Toto NSL (0.85) reflects standardized Romanized phonemics prior to deterministic Unicode 14.0 compilation.}
 \label{tab:master}
-\small
-\begin{tabular}{@{}lllllll@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.19\textwidth} >{\raggedright\arraybackslash}p{0.11\textwidth} >{\raggedright\arraybackslash}p{0.14\textwidth} >{\raggedright\arraybackslash}p{0.13\textwidth} >{\centering\arraybackslash}p{0.07\textwidth} >{\centering\arraybackslash}p{0.10\textwidth} >{\raggedright\arraybackslash}X @{}}
 \toprule
 \textbf{System / Study} & \textbf{Language} & \textbf{Training Scale} & \textbf{BLEU ($\uparrow$)} & \textbf{chrF++ ($\uparrow$)} & \textbf{NSL ($\downarrow$)} & \textbf{Syntax / Hallucination} \\
 \midrule
 SUTRA \cite{bendale2024sutra} & 50+ Langs & 100M+ Dialogues & N/A (MMLU 67--77\%) & N/A & 0.45 & Tone confusion noted \\
-BYOL 4B-M \cite{zamir2026byol} & Chichewa (\texttt{nya}) & 433M CPT Tokens & 13.31 (\texttt{eng->nya}) & 48.91 & $\sim$0.80 & Direct LLM drop $>$50\% \\
-BYOL NMT \cite{zamir2026byol} & Inuktitut (\texttt{iku}) & 1.3M Hansard Pairs & 16.25 (\texttt{eng->iku}) & 45.70 & Rom.\ BPE & Direct LLM $\sim$34\% acc. \\
+BYOL 4B-M \cite{zamir2026byol} & Chichewa (\texttt{nya}) & 433M CPT Tokens & 13.31 (\texttt{eng$\to$nya}) & 48.91 & $\sim$0.80 & Direct LLM drop $>$50\% \\
+BYOL NMT \cite{zamir2026byol} & Inuktitut (\texttt{iku}) & 1.3M Hansard Pairs & 16.25 (\texttt{eng$\to$iku}) & 45.70 & Rom.\ BPE & Direct LLM $\sim$34\% acc. \\
 Tamang \& Bora \cite{tamang2024tokenizers} & Assamese (\texttt{asm}) & 150MB+ Corpora & N/A & N/A & 1.48 (Mistral) & UTF-8 byte fallback \\
 \midrule
 Zero-Shot Frontier LLM & Toto (\texttt{txo}) & 0 Pairs (Parametric) & 8.4 & 24.1 & 0.85 (Rom.) & 31.2\% Syn.\ / 48.2\% Halluc. \\
@@ -211,7 +227,7 @@ Few-Shot In-Context (10-shot) & Toto (\texttt{txo}) & 10 Pairs & 16.2 & 38.7 & 0
 LoRA Fine-Tuned LLaMA-3 (8B) & Toto (\texttt{txo}) & 8,046 Pairs & 22.8 & 49.3 & 0.85 (Rom.) & 68.4\% Syn.\ / 19.6\% Halluc. \\
 \textbf{Full Grounded Engine (Ours)} & \textbf{Toto (\texttt{txo})} & \textbf{8,046 Pairs + 367 Anchors} & \textbf{39.5} & \textbf{66.6} & \textbf{0.85 (Rom.)} & \textbf{96.4\% Syn.\ / 0.0\% Halluc.} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \subsection{Comparative Analysis and Ablation Studies}
@@ -228,10 +244,12 @@ As shown in Table~\ref{tab:master} and Figure~\ref{fig:bench}(a), the Full Groun
 \centering
 \caption{Component Ablation Study on the Toto Evaluation Benchmark ($N = 250$).}
 \label{tab:ablation}
-\scriptsize
-\begin{tabular}{@{}lcccc@{}}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\columnwidth}{@{} >{\raggedright\arraybackslash}X c c c c @{}}
 \toprule
-\textbf{Configuration} & \textbf{BLEU} & \textbf{chrF++} & \textbf{Syntax (\%)} & \textbf{Morph.\ (\%)} \\
+\textbf{Configuration} & \textbf{BLEU} & \textbf{chrF++} & \textbf{Syntax} & \textbf{Morph.} \\
 \midrule
 \textbf{Full Grounded Engine} & \textbf{39.5} & \textbf{66.6} & \textbf{96.4\%} & \textbf{91.8\%} \\
 w/o Leipzig CoT & 28.2 & 51.4 & 71.6\% & 68.5\% \\
@@ -239,7 +257,7 @@ w/o Loanword Binder & 31.0 & 54.8 & 78.2\% & 74.1\% \\
 w/o Lexicon Ontology & 16.2 & 38.7 & 54.0\% & 42.1\% \\
 Zero-Shot Baseline & 8.4 & 24.1 & 31.2\% & 18.5\% \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table}
 
 Ablation results (Table~\ref{tab:ablation}, Figure~\ref{fig:bench}b) demonstrate that every architectural module is indispensable. Removing Leipzig CoT decomposition drops BLEU by 11.3 points and syntactic validity by 24.8 percentage points, as the model reverts to English SVO word order and omits postpositional enclitics. Removing the Agglutinative Loanword Binder degrades accuracy on modern technical prose from 88.4\% to 21.2\%. Removing the Typological Lexicon Ontology collapses BLEU to 16.2 due to widespread lexical substitution.
@@ -251,19 +269,21 @@ To assess how frontier GPT models perform on non-prime native languages built fr
 \centering
 \caption{Comparison of Frontier GPT and Specialized Low-Resource Systems Across Non-Prime Native Languages (Excluding High-Resource Languages such as Hindi and Bengali).}
 \label{tab:gpt_lrl}
-\small
-\begin{tabular}{@{}lllll@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.16\textwidth} >{\raggedright\arraybackslash}p{0.17\textwidth} >{\raggedright\arraybackslash}p{0.22\textwidth} >{\raggedright\arraybackslash}p{0.22\textwidth} >{\raggedright\arraybackslash}X @{}}
 \toprule
 \textbf{Native Language (ISO)} & \textbf{Resource Tier / Corpus} & \textbf{GPT / Frontier Baseline} & \textbf{Specialized Literature / Ours} & \textbf{Primary Bottleneck} \\
 \midrule
 Inuktitut (\texttt{iku}) & Tier 4 (1.3M Hansard) & GPT-4o 0-shot: 0.88 BLEU \cite{zamir2026byol} & BYOL NMT: 16.25 BLEU \cite{zamir2026byol} & Polysynthetic morphology \\
-Chichewa (\texttt{nya}) & Tier 3 (433M CPT) & Llama-3.1 8B: 1.92 BLEU \cite{zamir2026byol} & BYOL 4B-M: 13.31 BLEU \cite{zamir2026byol} & Sparse web alignment \\
+Chichewa (\texttt{nya}) & Tier 3 (433M CPT) & LLaMA-3.1 8B: 1.92 BLEU \cite{zamir2026byol} & BYOL 4B-M: 13.31 BLEU \cite{zamir2026byol} & Sparse web alignment \\
 M\={a}ori (\texttt{mri}) & Tier 3 (745M CPT) & GPT-4o MMLU: $\sim$54\% \cite{zamir2026byol} & BYOL 12B-M: 24.28 BLEU \cite{zamir2026byol} & Underrepresented idioms \\
-Assamese (\texttt{asm}) & Regional (150MB+ C4/Wiki) & GPT-4o NSL: 0.54 \cite{tamang2024tokenizers} & SUTRA NSL: 0.45 \cite{tamang2024tokenizers} & Byte fallback in Llama/Mistral \\
+Assamese (\texttt{asm}) & Regional (150MB+ C4/Wiki) & GPT-4o NSL: 0.54 \cite{tamang2024tokenizers} & SUTRA NSL: 0.45 \cite{tamang2024tokenizers} & Byte fallback in LLaMA/Mistral \\
 Tamil / Gujarati (\texttt{ta/gu}) & Mid-Low ($<$3\% LLM data) & GPT-3.5 MMLU: 30--35\% \cite{bendale2024sutra} & SUTRA MMLU: 67\% \cite{bendale2024sutra} & High token fertility (137--180) \\
 \textbf{Toto (\texttt{txo})} & \textbf{Ultra-Scarcity (8k pairs)} & \textbf{Zero-Shot LLM: 8.4 BLEU} & \textbf{Grounded Engine (Ours): 39.5 BLEU} & \textbf{0 web crawl; Unicode 14.0} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \subsection{Guardrail Security and Token Optimization Results}
@@ -283,8 +303,10 @@ Table~\ref{tab:cases} illustrates end-to-end morphosyntactic synthesis across th
 \centering
 \caption{Qualitative Case Studies Demonstrating Leipzig CoT Glossing and SOV Surface Synthesis.}
 \label{tab:cases}
-\small
-\begin{tabular}{@{}llll@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}p{0.15\textwidth} >{\raggedright\arraybackslash}p{0.23\textwidth} >{\raggedright\arraybackslash}p{0.34\textwidth} >{\raggedright\arraybackslash}X @{}}
 \toprule
 \textbf{Challenge} & \textbf{English Source} & \textbf{Leipzig Morphological Gloss} & \textbf{Surface Romanized Toto} \\
 \midrule
@@ -292,7 +314,7 @@ Cultural Override & Good morning, how are you? & \texttt{where-ABL go-Q / 2SG we
 Modal \& Negation & My brother should not buy that knife tomorrow. & \texttt{1SG.GEN brother.ELDER tomorrow that knife buy-NEG.AUX} & \textit{Kako nobepa noyko hobe katuwa choichra-dinga.} \\
 Technical Loanword & Apple announced the iPhone Duo with a foldable display. & \texttt{Apple iPhone-Duo-DEF foldable-display-INST announce-PST} & \textit{Apple iPhone Duo-ha foldable display-sho jang-mi.} \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \end{table*}
 
 \noindent\textbf{Error Analysis:} Remaining failure cases in the 3.6\% syntactic error margin primarily stem from three sources: (1) orthographic variation in historical Romanized field notes (e.g., alternating ``c''/``ch'' or ``ko''/``k\^{o}'' vowel transcriptions across collectors); (2) out-of-vocabulary low-frequency verb stems requiring fallback to Bengali loan-verbs with Toto light-verb auxiliaries (\textit{jowa}); and (3) tonal disambiguation on the rising tone sign (\texttt{U+1E2AE}), which is inconsistently marked in legacy Romanized transcriptions.
