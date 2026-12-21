@@ -1,0 +1,21 @@
+# Environment & Secrets
+.env
+*.env
+.env.*
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+
+# Archives & binary scratch drafts
+*.zip
+*.docx
+*.pdf
