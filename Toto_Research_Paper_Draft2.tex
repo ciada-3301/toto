@@ -289,4 +289,12 @@ S. W. Zamir, W. Hamidouche, B. Ben Amor, L. Marotti, I. Becker-Reshef, and J. La
 
 \end{thebibliography}
 
+\appendix
+\section{Code Availability and Reproducibility Workflow}
+The complete source code, corpus extraction scripts (\texttt{extract\_corpus.py}), deterministic Unicode 14.0 transliteration engine (\texttt{toto\_unicode.py} / \texttt{web\_app/lib/toto-unicode.ts}), codified grammar and Core Lexicon (\texttt{web\_app/lib/knowledge-base.ts}), six-layer guardrail module (\texttt{web\_app/lib/guardrails.ts}), and Next.js web deployment interface (\texttt{web\_app/}) are publicly maintained at:
+\begin{center}
+\url{https://github.com/ciada-3301/toto}
+\end{center}
+To reproduce the end-to-end execution workflow: (1) run \texttt{extract\_corpus.py} on raw OpenXML modules to generate the 8,046-pair JSONL corpus; (2) configure and run the Next.js application inside \texttt{web\_app/} to expose the \texttt{/api/translate} and \texttt{/api/chat} routes with the grounded ontology and six-layer guardrails; and (3) invoke \texttt{roman\_to\_toto()} for deterministic Unicode 14.0 script synthesis.
+
 \end{document}
