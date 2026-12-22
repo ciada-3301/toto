@@ -44,7 +44,7 @@ While Large Language Models (LLMs) have achieved remarkable fluency across globa
 \noindent\textbf{Keywords:} Low-Resource NLP, Endangered Languages, Toto (\texttt{txo}), Neuro-Symbolic Synthesis, Leipzig Glossing, Unicode 14.0, Prompt-Injection Guardrails.
 
 \section{Introduction}
-The rapid proliferation of transformer-based Large Language Models (LLMs) has transformed natural language understanding, machine translation, and conversational AI. However, this progress remains heavily skewed toward a small fraction of globally dominant languages. Over 90\% of web-scale pretraining corpora such as Common Crawl originate from roughly twenty languages, leaving the vast long tail of the world's $\sim$7,000 languages systematically excluded from modern language technology \cite{joshi2020state}. This disparity is particularly acute in linguistically diverse nations such as India, where the Census documents 1,369 rationalized mother tongues beyond the 22 scheduled languages, yet fewer than a dozen receive substantive NLP support.
+The rapid proliferation of transformer-based Large Language Models (LLMs) has transformed natural language understanding, machine translation, and conversational AI. However, this progress remains heavily skewed toward a small fraction of globally dominant languages. Over 90\% of web-scale pretraining corpora such as Common Crawl originate from roughly twenty languages, leaving the vast long tail of the world's $\sim$7,000 languages systematically excluded from modern language technology \cite{joshi2020state}. This disparity is particularly acute in linguistically diverse nations such as India, where the Census documents 1,369 rationalized mother tongues beyond the 22 scheduled languages, yet fewer than a dozen receive substantive NLP support. Notably, the recent unified survey \textit{BhashaSutra} \cite{kumar2026bhashasutra} catalogs over 200 datasets, 50 benchmarks, and 100 models across 17 Indian NLP tasks and reports 206 resources for Hindi versus just \textbf{1} for Toto (a 206:1 disparity, confined solely to speech documentation with zero entries in machine translation, dialogue, morphology, or cultural NLP).
 
 The Toto language (ISO 639-3: \texttt{txo}), a critically endangered Tibeto-Burman language spoken primarily in the isolated enclave of Totopara in Alipurduar district, West Bengal, India, exemplifies what we term the \emph{ultra-scarcity frontier}. With a speaker population of approximately 1,600 individuals, Toto possesses zero indexed documents in Common Crawl or FineWeb2, zero Wikipedia articles, and no support from commercial machine translation (MT) engines. Furthermore, its native orthography---pioneered by Padma Shri Dhaniram Toto in his foundational Toto script book and orthography proposal \cite{toto2015script} and standardized in Unicode 14.0 (\texttt{U+1E290--U+1E2BF}) in September 2021 \cite{unicode2021toto}---is completely absent from the token vocabularies of contemporary frontier LLMs.
 
@@ -73,6 +73,20 @@ In the South Asian context, Tamang and Bora \cite{tamang2024repo} highlighted th
 
 \subsection{Neuro-Symbolic Grounding and Safety in Low-Resource Settings}
 Chain-of-Thought (CoT) prompting \cite{wei2022cot} and interlinear morphological glossing \cite{comrie2008leipzig} provide structured inductive bias when statistical pretraining is unavailable. Simultaneously, recent safety evaluations warn that low-resource adaptation can reverse alignment: Zamir et al.\ \cite{zamir2026byol} observed ToxiGen safety scores plummeting from 81.49\% to 42.45\% after unmerged LRL fine-tuning, and Yong et al.\ \cite{yong2023lrljailbreak} demonstrated that low-resource languages can bypass LLM safety filters. Consequently, public-facing LRL deployments require explicit architectural guardrails to protect persona lock and output reliability rather than relying solely on parametric alignment.
+
+\subsection{Unified Surveys of Indian NLP and Alignment with \textit{BhashaSutra}}
+Kumar et al.\ \cite{kumar2026bhashasutra} introduce \textit{BhashaSutra}, a comprehensive task-centric survey consolidating 200+ datasets, 50+ benchmarks, and 100+ models/tools across six high-level groups and 17 Indian NLP tasks (spanning core linguistic processing, semantics, generation/translation, retrieval/dialogue, speech/multimodality, and societal/cultural reasoning). Unlike empirical systems papers, \textit{BhashaSutra} adopts a \emph{macro-level, retrospective survey methodology}: it neither introduces new corpora nor reproduces experimental baselines, instead diagnosing ecosystem-wide bottlenecks and articulating a roadmap for future research.
+
+\noindent\textbf{Methodological and Ideological Differences:} Whereas \textit{BhashaSutra} documents broad progress across the 22 scheduled languages, it explicitly identifies a core ideological tension in current Indic NLP: \emph{translation-based resource construction} enables rapid scaling but frequently fails to preserve indigenous linguistic, pragmatic, and socio-cultural nuances. Our work diverges from scalable translation-first pipelines by taking a \emph{micro-level, constructive, ontology-grounded} stance for a single ultra-scarcity language (\texttt{txo}, resource count $=1$ in \textit{BhashaSutra}, restricted solely to speech corpora). Instead of treating Toto as a translation target of English-centric web text, we prioritize typological fidelity, culturally authentic pragmatic overrides, and deterministic Unicode 14.0 script integrity.
+
+\noindent\textbf{How Our Work Operationalizes and Continues \textit{BhashaSutra}:} Rather than overlapping with \textit{BhashaSutra}'s taxonomic scope, our system directly executes several open recommendations laid out in its Future Directions (Appendix~D) and Evaluation Reporting Guidelines (Section~8):
+\begin{itemize}
+    \item \textit{Coverage Beyond High-Resource Tongues (D.1):} Moves Toto from a count of 1 (speech-only) into active generative translation, morphological glossing, and conversational dialogue.
+    \item \textit{Disaggregated Evaluation Beyond Aggregates (D.2):} Reports not only BLEU/chrF++ but also SOV syntax validity, morphological precision, hallucination rate, and ablations across pragmatic, modal, and technical domains.
+    \item \textit{Culturally Grounded Modeling (D.3):} Resolves the scalability--cultural-fidelity trade-off through mandatory pragmatic overrides (e.g., situational greetings) rather than literal English calques.
+    \item \textit{Romanization \& Code-Mixing as First-Class Phenomena (D.5):} Embraces decoupled Romanized phonemics alongside agglutinative loanword adaptation as a principled bridge to native Unicode 14.0 rendering.
+    \item \textit{Bridging Research and Deployment (D.7) \& Safety (D.4):} Ships a maintained, reproducible web deployment (\texttt{web\_app/}) with voice dictation, six-layer guardrails, and standardized reporting (clear zero-overlap splits, explicit metric definitions, script/dialect coverage, and domain context).
+\end{itemize}
 
 \section{Linguistic Profile and Corpus Engineering}
 
@@ -349,6 +363,9 @@ A. Guha, S. Saha, D. Ballav, S. Mitra, and H. Chakraborty. 2025. Integrating Lin
 
 \bibitem{joshi2020state}
 P. Joshi, S. Santy, A. Budhiraja, K. Bali, and M. Choudhury. 2020. The state and fate of linguistic diversity and inclusion in the NLP world. In \textit{Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL)}, pages 6282--6293.
+
+\bibitem{kumar2026bhashasutra}
+R. Kumar, D. Raj, and S. Saha. 2026. BhashaSutra: A Task-Centric Unified Survey of Indian NLP Datasets, Corpora, and Resources. \textit{arXiv preprint arXiv:2604.18423}.
 
 \bibitem{popovic2017chrf}
 M. Popovi\'{c}. 2017. chrF++: Words helping character n-grams. In \textit{Proceedings of the Second Conference on Machine Translation (WMT)}, pages 612--618.
